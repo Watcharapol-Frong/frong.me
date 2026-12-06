@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import FloatingNav from "@/components/FloatingNav";
 import ScrollRevealText from "@/components/ScrollRevealText";
@@ -85,17 +85,36 @@ const AboutIsland = () => {
     { company: "INDEX LIVING MALL", period: "2019 – 2021" },
   ];
 
-  const skills = [
-    "Excel",
-    "Python",
-    "R",
-    "SQL",
-    "Cloud",
-    "Statistics",
-    "Classical ML",
-    "AI",
-    "Data Visualization",
-    "UXUI Design",
+  const skillGroups = [
+    {
+      label: "Data & Tech",
+      items: [
+        "Excel",
+        "Python",
+        "R",
+        "SQL",
+        "Cloud",
+        "Statistics",
+        "Classical ML",
+        "AI",
+        "Data Visualization",
+        "UXUI Design",
+      ],
+    },
+    {
+      label: "E-commerce & Operations",
+      items: [
+        "Shopee & Lazada Seller Center",
+        "Order Processing",
+        "Shipment Tracking",
+        "Stock Coordination",
+        "Product Listings",
+        "SKU & Pricing Updates",
+        "Promotion Setup",
+        "Operational Reporting",
+        "Customer Support",
+      ],
+    },
   ];
 
   // Preview: show top 4 certs in the grid
@@ -175,9 +194,23 @@ const AboutIsland = () => {
               <h3 className="text-xs uppercase tracking-widest text-muted-foreground mb-4 border-b border-border pb-2">
                 Skills
               </h3>
-              <p className="text-sm text-foreground leading-relaxed">
-                {skills.join(" · ")}
-              </p>
+              <div className="space-y-4">
+                {skillGroups.map((group) => (
+                  <div key={group.label}>
+                    <p className="text-xs text-muted-foreground mb-1">{group.label}</p>
+                    <p className="text-sm text-foreground leading-relaxed">
+                      {group.items.map((skill, i) => (
+                        <Fragment key={skill}>
+                          <span className="whitespace-nowrap">
+                            {skill}
+                            {i < group.items.length - 1 && " ·"}
+                          </span>{" "}
+                        </Fragment>
+                      ))}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </div>
 
             {/* Work Experience */}
