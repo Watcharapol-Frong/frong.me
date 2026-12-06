@@ -100,6 +100,7 @@ const AboutIsland = () => {
         "AI",
         "Data Visualization",
         "UXUI Design",
+        "Critical Thinking",
       ],
     },
     {
