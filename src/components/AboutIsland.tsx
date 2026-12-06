@@ -5,12 +5,16 @@ import ScrollRevealText from "@/components/ScrollRevealText";
 import { Mail, MapPin, Linkedin, Github, X, ChevronRight } from "lucide-react";
 
 const allCertifications = [
+  { name: "AWS: Cloud Essentials and Core Services", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/376ab2e1-1023-4ef2-9c86-cdabfc215d0f" },
+  { name: "Guided Project: Data Visualization with Looker Studio", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/46ef8320-2eab-43cb-8e31-2d359c472ac0" },
   { name: "Effective Storytelling with AI", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/8b692689-19d1-4bc6-b63c-daa0c01c5c39" },
   { name: "Design Dashboard Principles", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/244c1689-f6a2-42b4-9adf-bbbd8b29e252" },
   { name: "Service Design Essentials", org: "", year: "2025", url: "https://www.skooldio.com/certificate/a9d37fe4-dde6-4f29-8d77-ca9cc5b9ec2c" },
   { name: "Design Thinking for Innovation", org: "", year: "2025", url: "https://www.skooldio.com/certificate/5add5fa5-014a-4e87-8613-d1e265bc769f" },
   { name: "Data Analysis with Excel", org: "", year: "2025", url: "https://www.skooldio.com/certificate/bafc67a1-eb68-4e68-aa12-eece7dbc759c" },
+  { name: "Unlock AI with Prompt Engineering", org: "Skooldio", year: "2025", url: "https://www.skooldio.com/certificate/ebb7cf85-a270-4e42-aeef-f8022f26a3c9" },
   { name: "Data Storytelling with Infographic", org: "", year: "2025", url: "https://www.skooldio.com/certificate/397fa356-8e99-4444-8ad4-54c9e5b2d9b3" },
+  { name: "Statistics for Data Science", org: "Skooldio", year: "2025", url: "https://www.skooldio.com/certificate/fd03fc9d-7453-436e-968d-5ef6d41de8d4" },
   { name: "AI Development Scholarship", org: "42Bangkok & PMU-B", year: "2025" },
   { name: "Excel Certification", org: "W3Schools", year: "2025", url: "https://verify.w3schools.com/1PN7SXB58K" },
   { name: "SQL Certification", org: "W3Schools", year: "2025", url: "https://verify.w3schools.com/1PNZLL04OO" },
@@ -19,6 +23,7 @@ const allCertifications = [
   { name: "Python Certification", org: "W3Schools", year: "2025", url: "https://verify.w3schools.com/1PV5G3VOWV" },
   { name: "AWS Cloud Certification", org: "W3Schools", year: "2025", url: "https://verify.w3schools.com/1PVB7QYU8O" },
   { name: "Git Certification", org: "W3Schools", year: "2025", url: "https://verify.w3schools.com/1PVTMRJIPS" },
+  { name: "Creating Your Voxel Art with VoxEdit", org: "Skooldio", year: "2024", url: "https://www.skooldio.com/certificate/c5ca7c96-a4e8-4c02-9b98-92db1a2fef52" },
   { name: "Data Pipelines with Airflow", org: "", year: "2024", url: "https://www.skooldio.com/certificate/277aeb0b-ac51-42b8-b973-e7b15460a679" },
   { name: "Effective Data Storytelling", org: "", year: "2024", url: "https://www.skooldio.com/certificate/8292773d-2560-4657-b2f0-91e2cef45dd9" },
   { name: "Usability Design & Psychology for Digital Products", org: "", year: "2024", url: "https://www.skooldio.com/certificate/9b0b8f94-b464-4799-94f4-c33402b2cfe6" },
