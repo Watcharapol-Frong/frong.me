@@ -78,10 +78,10 @@ const AboutIsland = () => {
     return () => window.removeEventListener("keydown", handleKey);
   }, []);
 
-  const experience = [
-    { company: "CP Axtra (Makro Pro)", period: "2025 – Present" },
-    { company: "Com7 Public Company Limited", period: "2023 – 2025" },
-    { company: "ACTIVE NATION CO., LTD", period: "2021 – 2023" },
+  const experience: { company: string; role?: string; period: string }[] = [
+    { company: "CP Axtra (Makro Pro)", role: "Category Support", period: "Aug 2025 – Present" },
+    { company: "Com7 Public Company Limited", role: "Sales Associate (Retail)", period: "May 2023 – Jun 2025" },
+    { company: "ACTIVE NATION CO., LTD", role: "E-commerce Operations", period: "Jul 2021 – Apr 2023" },
     { company: "INDEX LIVING MALL", period: "2019 – 2021" },
   ];
 
@@ -185,10 +185,13 @@ const AboutIsland = () => {
               <h3 className="text-xs uppercase tracking-widest text-muted-foreground mb-4 border-b border-border pb-2">
                 Work Experience
               </h3>
-              <ul className="space-y-1">
+              <ul className="space-y-3">
                 {experience.map((item) => (
                   <li key={item.company} className="text-sm">
                     <span className="block">{item.company}</span>
+                    {item.role && (
+                      <span className="block text-muted-foreground">{item.role}</span>
+                    )}
                     <span className="text-muted-foreground text-xs">{item.period}</span>
                   </li>
                 ))}
