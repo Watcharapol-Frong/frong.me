@@ -5,6 +5,8 @@ import ScrollRevealText from "@/components/ScrollRevealText";
 import { Mail, MapPin, Linkedin, Github, X, ChevronRight } from "lucide-react";
 
 const allCertifications = [
+  { name: "AWS: Cloud Essentials and Core Services", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/376ab2e1-1023-4ef2-9c86-cdabfc215d0f" },
+  { name: "Guided Project: Data Visualization with Looker Studio", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/46ef8320-2eab-43cb-8e31-2d359c472ac0" },
   { name: "Effective Storytelling with AI", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/8b692689-19d1-4bc6-b63c-daa0c01c5c39" },
   { name: "Design Dashboard Principles", org: "Skooldio", year: "2026", url: "https://www.skooldio.com/certificate/244c1689-f6a2-42b4-9adf-bbbd8b29e252" },
   { name: "Service Design Essentials", org: "", year: "2025", url: "https://www.skooldio.com/certificate/a9d37fe4-dde6-4f29-8d77-ca9cc5b9ec2c" },
